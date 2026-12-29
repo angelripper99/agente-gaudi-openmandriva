@@ -107,7 +107,6 @@ pkcs11-tool --module /opt/lib/SCMiddleware/libidop11.so -L
 pkcs11-tool --module /opt/lib/SCMiddleware/libidop11.so -O --type cert
 ```
 
-En esta máquina esos comandos vieron la ranura 0 como el Bit4id miniLector-s, un token con etiqueta BCCR, modelo NXP ChipDoc, y los dos certificados: el de autenticación y el de firma. Firmar e iniciar sesión siguen pidiendo el PIN dentro de la aplicación. No escriba el PIN en la línea de comandos.
 
 `idoss.conf` apunta la licencia a `/etc`, las trazas a `/tmp` y los perfiles a `~/.local/share/SCMiddleware/Profiles`. La interfaz del token es `IAS = libt_ias.so`. `xsd.bin` se desempaca en `/opt/share/SCMiddleware/shema` (esa ortografía es la que usa el middleware).
 
