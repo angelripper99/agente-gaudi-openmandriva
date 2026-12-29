@@ -189,15 +189,6 @@ público `HUB.GAUDI.SINPE.FI.CR` y el actualizador público
 `Actualizador.GAUDI.SINPE.FI.CR`. Una sesión que funciona registra
 `El estado de la sesion: Conectado`.
 
-## Qué se comprobó en esta máquina
-
-- `ldd` sobre SCManager, `libidop11.so`, `idocachesrv`, `WebKitWebProcess`, `libASEP11.so`, el lanzador de GAUDI y el `java` incluido no reportó bibliotecas faltantes.
-- `pcscd.socket` está habilitado. El servicio de usuario `idocachesrv` está habilitado.
-- `pkcs11-tool -L` y `pkcs11-tool -O --type cert` funcionaron con el lector y la tarjeta insertados, sin enviar un PIN.
-- SCManager siguió en ejecución y poseía `fr.idopte.scmiddleware`.
-- Agente GAUDI llegó a `Conectado` en el concentrador público.
-- `xembedsniproxy` posee `_NET_SYSTEM_TRAY_S0` y el icono de GAUDI permanece registrado como `JavaEmbeddedFrame`. Un clic derecho entregado por ese proxy abrió el menú Swing encima del icono y lo dejó visible; un clic en otro lugar lo ocultó. Una prueba aparte de JavaFX con `SystemTray` se acopló y se desacopló del mismo modo, y así se evitó la ruta de `System.exit`.
-
 ## Uso diario
 
 ```bash
